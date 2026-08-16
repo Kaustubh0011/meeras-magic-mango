@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Meera's Magic Mango - An interactive digital children's e-book"
+    >
+
+    <title>Meera's Magic Mango</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================================================= -->
+    <!-- PREMIUM MANGO TREE LOADING ANIMATION -->
+    <!-- ================================================= -->
+
+    <div id="loader">
+
+        <div class="loader-scene">
+
+
+            <!-- SUN -->
+
+            <div class="loader-sun"></div>
+
+
+            <!-- CLOUDS -->
+
+            <div class="loader-cloud cloud-one"></div>
+
+            <div class="loader-cloud cloud-two"></div>
+
+
+            <!-- SPARKLES -->
+
+            <div class="sparkle sparkle-one">✦</div>
+
+            <div class="sparkle sparkle-two">✦</div>
+
+            <div class="sparkle sparkle-three">✦</div>
+
+
+            <!-- TREE AREA -->
+
+            <div class="tree-stage">
+
+
+                <!-- SOIL -->
+
+                <div class="soil">
+
+                    <div class="soil-line"></div>
+
+                </div>
+
+
+                <!-- MANGO SEED -->
+
+                <div class="mango-seed"></div>
+
+
+                <!-- MANGO TREE -->
+
+                <div class="mango-tree">
+
+
+                    <!-- TRUNK -->
+
+                    <div class="tree-trunk"></div>
+
+
+                    <!-- BRANCHES -->
+
+                    <div class="tree-branch branch-left"></div>
+
+                    <div class="tree-branch branch-right"></div>
+
+                    <div class="tree-branch branch-middle-left"></div>
+
+                    <div class="tree-branch branch-middle-right"></div>
+
+
+                    <!-- LEAVES -->
+
+                    <div class="tree-leaf leaf-1"></div>
+
+                    <div class="tree-leaf leaf-2"></div>
+
+                    <div class="tree-leaf leaf-3"></div>
+
+                    <div class="tree-leaf leaf-4"></div>
+
+                    <div class="tree-leaf leaf-5"></div>
+
+                    <div class="tree-leaf leaf-6"></div>
+
+                    <div class="tree-leaf leaf-7"></div>
+
+                    <div class="tree-leaf leaf-8"></div>
+
+                    <div class="tree-leaf leaf-9"></div>
+
+
+                    <!-- MANGOES -->
+
+                    <div class="mango-fruit mango-one">
+
+                        <span></span>
+
+                    </div>
+
+
+                    <div class="mango-fruit mango-two">
+
+                        <span></span>
+
+                    </div>
+
+
+                    <div class="mango-fruit mango-three">
+
+                        <span></span>
+
+                    </div>
+
+
+                    <div class="mango-fruit mango-four">
+
+                        <span></span>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- TITLE -->
+
+            <div class="loader-title">
+
+                <h1>Meera's Magic Mango</h1>
+
+                <p>A little seed. A big dream.</p>
+
+            </div>
+
+
+            <!-- LOADING DOTS -->
+
+            <div class="loading-dots">
+
+                <span></span>
+
+                <span></span>
+
+                <span></span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- DIGITAL E-BOOK -->
+    <!-- ================================================= -->
+
+    <main id="ebook">
+
+
+        <div class="book-container">
+
+
+            <!-- BOOK HEADER -->
+
+            <div class="book-header">
+
+                <h1>🥭 Meera's Magic Mango</h1>
+
+                <p id="pageNumber">
+                    Page 1 of 12
+                </p>
+
+            </div>
+
+
+            <!-- BOOK PAGE -->
+
+            <div class="page-wrapper">
+
+                <img
+                    id="bookPage"
+                    src="images/page1.jpg"
+                    alt="Meera's Magic Mango"
+                >
+
+            </div>
+
+
+            <!-- PAGE CONTROLS -->
+
+            <div class="controls">
+
+
+                <button
+                    id="previousBtn"
+                    onclick="previousPage()"
+                >
+
+                    ← Previous
+
+                </button>
+
+
+                <button
+                    id="nextBtn"
+                    onclick="nextPage()"
+                >
+
+                    Next →
+
+                </button>
+
+
+            </div>
+
+
+            <!-- NARRATION -->
+
+            <div class="narration">
+
+
+                <button
+                    onclick="readPage()"
+                    id="readButton"
+                >
+
+                    🔊 Read This Page
+
+                </button>
+
+
+                <button
+                    onclick="stopReading()"
+                >
+
+                    ⏹ Stop
+
+                </button>
+
+
+            </div>
+
+
+            <!-- WHAT WE LEARN -->
+
+            <section class="lesson">
+
+
+                <h2>🌳 What We Learn</h2>
+
+
+                <p>
+
+                    A small seed can grow into something wonderful.
+                    When we care for nature, nature takes care of us.
+
+                </p>
+
+
+                <p>
+
+                    Plant a seed, care for it, and help make
+                    our world greener.
+
+                </p>
+
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
